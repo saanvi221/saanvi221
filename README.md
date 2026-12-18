@@ -4,7 +4,7 @@
 
 - 🚀 Currently deploying **HireFlow** — a role-based internship & hiring platform (React, Node.js, Express, MongoDB)
 - 💡 Interested in **Full-Stack Engineering**, **Frontend Architecture**, and **Applied Machine Learning**
-- 📫 Reach me at: **your.email@gmail.com** | [LinkedIn](https://linkedin.com/in/your-linkedin-handle)
+- 📫 Reach me at: **your.email@gmail.com** | [LinkedIn](https://linkedin.com/in/www.linkedin.com/in/saanvi-mishra-a107a8313)
 
 ---
 
@@ -48,5 +48,5 @@
 
 ### Let's Connect
 
-- 💼 **LinkedIn:** [linkedin.com/in/your-linkedin-handle](https://linkedin.com/in/your-linkedin-handle)
-- 📧 **Email:** your.email@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/your-linkedin-handle](https://linkedin.com/in/www.linkedin.com/in/saanvi-mishra-a107a8313)
+- 📧 **Email:** your.msaanvi2006@gmail.com
